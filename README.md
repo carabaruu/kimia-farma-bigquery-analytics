@@ -19,4 +19,4 @@ kf_final_transaction, kf_kantor_cabang, kf_product, kf_inventory
   pasangan cabang-produk memiliki rata-rata 4,07 baris, sehingga penggabungan akan menggandakan transaksi
 
 ## Dashboard
-Looker Studio: (tempel link dashboard di sini)
+Looker Studio: https://datastudio.google.com/reporting/0870f037-827e-4a88-8d88-c971b8eecc3b
